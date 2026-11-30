@@ -10,6 +10,6 @@ bcrypt>=5.0.0,<6
 python-multipart>=0.0.34,<0.0.35
 slowapi>=0.1.10,<0.2
 fpdf2>=2.9.0,<3
-icalendar>=7.3.0,<8
+icalendar>=7.3.2,<8
 apscheduler>=3.11.3,<4
 httpx>=0.28.1,<0.29
