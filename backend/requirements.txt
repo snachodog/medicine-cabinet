@@ -12,4 +12,4 @@ slowapi>=0.1.10,<0.2
 fpdf2>=2.9.0,<3
 icalendar>=7.3.2,<8
 apscheduler>=3.11.3,<4
-httpx>=0.28.1,<0.29
+httpx>=0.29.0,<0.30
