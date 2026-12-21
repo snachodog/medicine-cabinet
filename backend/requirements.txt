@@ -1,5 +1,5 @@
 fastapi>=0.167.0,<0.168
-uvicorn[standard]>=0.56.0,<0.57
+uvicorn[standard]>=0.58.0,<0.59
 sqlalchemy>=2.1.10,<2.2
 psycopg2-binary>=2.9.13,<3
 python-dotenv>=1.2.4,<2
