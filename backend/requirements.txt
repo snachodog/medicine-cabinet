@@ -1,4 +1,4 @@
-fastapi>=0.167.0,<0.168
+fastapi>=0.168.3,<0.169
 uvicorn[standard]>=0.56.0,<0.57
 sqlalchemy>=2.1.10,<2.2
 psycopg2-binary>=2.9.13,<3
