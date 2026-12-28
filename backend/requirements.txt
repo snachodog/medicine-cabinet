@@ -11,5 +11,5 @@ python-multipart>=0.0.34,<0.0.35
 slowapi>=0.1.10,<0.2
 fpdf2>=2.9.0,<3
 icalendar>=7.3.3,<8
-apscheduler>=3.11.3,<4
+apscheduler>=3.11.4,<4
 httpx>=0.29.0,<0.30
