@@ -496,17 +496,7 @@ def get_audit_logs(
     q = db.query(models.AuditLog).order_by(models.AuditLog.timestamp.desc())
 
     if scope_to_account_id is not None:
-        # Only show logs from accounts that share at least one person with the requester
-        shared_person_ids = (
-            db.query(models.AccountPersonAccess.person_id)
-            .filter(models.AccountPersonAccess.account_id == scope_to_account_id)
-        )
-        household_account_ids = (
-            db.query(models.AccountPersonAccess.account_id)
-            .filter(models.AccountPersonAccess.person_id.in_(shared_person_ids))
-            .distinct()
-        )
-        q = q.filter(models.AuditLog.account_id.in_(household_account_ids))
+        q = q.filter(models.AuditLog.account_id == scope_to_account_id)
 
     if entity_type:
         q = q.filter(models.AuditLog.entity_type == entity_type)

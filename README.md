@@ -71,7 +71,7 @@ Planned features and known gaps are tracked as [enhancement issues](https://gith
 | Self-hosting | Docker and Docker Compose |
 | Image | `dogiakos/medicine-cabinet:latest` |
 
-Each [release](https://github.com/snachodog/medicine-cabinet/releases) is also published as a versioned image tag, for example `dogiakos/medicine-cabinet:1.2.1`, if you'd rather pin a version than follow `latest`.
+Each [release](https://github.com/snachodog/medicine-cabinet/releases) is also published as a versioned image tag, for example `dogiakos/medicine-cabinet:1.2.4`, if you'd rather pin a version than follow `latest`.
 
 ---
 
